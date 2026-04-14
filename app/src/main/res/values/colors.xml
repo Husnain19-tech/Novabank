@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="background">#0B1426</color>
+    <color name="card_bg">#1A2436</color>
+    <color name="card_bg_light">#253147</color>
+
+    <color name="accent">#00E676</color> <color name="accent_dark">#00C896</color> <color name="accent_alpha">#2600C896</color>
+
+    <color name="success">#00C853</color>
+    <color name="error">#FF5252</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_muted">#606060</color>
+
+    <color name="dot_inactive">#55FFFFFF</color>
+    <color name="divider">#1FFFFFFF</color>
+    <color name="input_field_border">#2A374F</color>
+</resources>
